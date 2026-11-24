@@ -2,6 +2,7 @@
 # REPO: https://github.com/DeadAt17/rule
 # UPDATED: 2026-03-09
 # TOTAL: 69
+DOMAIN-KEYWORD,copilot
 DOMAIN,muse.ai
 DOMAIN-SUFFIX,muse.ai
 DOMAIN-KEYWORD,alkalimakersuite-pa.clients6.google.com

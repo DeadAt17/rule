@@ -1,6 +1,19 @@
 # NAME: ai
 # REPO: https://github.com/DeadAt17/rule
 # UPDATED: 2026-11-28
+# Gemini 网页会同时请求页面、clients6 和静态资源。这些域名必须和 gemini.google.com 同一策略，否则会报流量异常。
+DOMAIN,www.google.com
+DOMAIN-SUFFIX,accounts.google.com
+DOMAIN-SUFFIX,clients6.google.com
+DOMAIN-SUFFIX,gstatic.com
+DOMAIN-SUFFIX,googleusercontent.com
+DOMAIN-SUFFIX,ogs.google.com
+DOMAIN-SUFFIX,one.google.com
+DOMAIN-SUFFIX,apis.google.com
+DOMAIN-SUFFIX,gemini.app.google
+DOMAIN-SUFFIX,antigravity.google
+DOMAIN-SUFFIX,antigravity-unleash.goog
+DOMAIN-KEYWORD,antigravity
 DOMAIN-KEYWORD,copilot
 DOMAIN,muse.ai
 DOMAIN-SUFFIX,muse.ai

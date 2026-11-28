@@ -1,6 +1,8 @@
 # NAME: delta
-# UPDATED: 2026-11-28
+# UPDATED: 2026-11-29
 DOMAIN-SUFFIX,argotunnel.com
 DOMAIN-SUFFIX,delta17.buzz
 DOMAIN-SUFFIX,delta17.top
+DOMAIN-SUFFIX,omniqvq.com
+IP-CIDR,149.118.52.179/32,no-resolve
 IP-CIDR,192.74.226.0/24,no-resolve
